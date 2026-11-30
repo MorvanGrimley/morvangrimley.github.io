@@ -3,22 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Morvan Grimley | Upcoming Creature Feature</title>
+    <title>Morvan Grimley | Dark Fiction Author</title>
     
-    <!-- Google Fonts: Courier Prime & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
     
     <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         
         body {
-            background: radial-gradient(circle at center, #1c120c 0%, #0a0503 100%);
+            background: radial-gradient(circle at center, #1c120c 0%, #060606 100%);
             color: #ebd1b5;
             font-family: 'Courier Prime', monospace;
             min-height: 100vh;
@@ -26,20 +21,20 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            padding: 40px 20px;
             position: relative;
         }
 
-        /* Ambient Desert Dust Engine */
+        /* Ambient Dust Engine */
         body::before {
             content: "";
             position: absolute;
             top: 0; left: 0; width: 100%; height: 100%;
             background-image: 
-                radial-gradient(circle, rgba(212, 131, 62, 0.08) 1px, transparent 1px),
-                radial-gradient(circle, rgba(139, 0, 0, 0.05) 2px, transparent 2px);
+                radial-gradient(circle, rgba(212, 131, 62, 0.06) 1px, transparent 1px),
+                radial-gradient(circle, rgba(0, 240, 255, 0.04) 2px, transparent 2px);
             background-size: 40px 40px, 60px 60px;
-            animation: dustDrift 20s linear infinite;
+            animation: dustDrift 25s linear infinite;
             z-index: 1;
             pointer-events: none;
         }
@@ -51,41 +46,35 @@
 
         .container {
             width: 100%;
-            max-width: 550px;
-            padding: 20px;
+            max-width: 650px;
             text-align: center;
             z-index: 2;
             display: flex;
             flex-direction: column;
-            gap: 30px;
+            gap: 35px;
         }
 
-        /* High-Definition Logo Framing */
         .brand-logo-frame {
-            width: 180px;
+            width: 150px;
             height: auto;
             margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
 
         .brand-logo-frame img {
             width: 100%;
-            height: auto;
             border-radius: 50%;
-            box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
-            border: 1px solid rgba(212, 131, 62, 0.2);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+            border: 2px solid rgba(212, 131, 62, 0.4);
         }
 
         .author-header h1 {
             font-family: 'Playfair Display', serif;
-            font-size: 2.2rem;
+            font-size: 2.4rem;
             letter-spacing: 0.15em;
             text-transform: uppercase;
             color: #d4833e;
             text-shadow: 0 0 15px rgba(212, 131, 62, 0.4);
-            margin-top: 10px;
+            margin-top: 15px;
             margin-bottom: 5px;
         }
 
@@ -96,143 +85,145 @@
             color: #8c725c;
         }
 
-        .ritual-warning {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 0.95rem;
-            letter-spacing: 0.25em;
-            color: #8b0000;
-            text-transform: uppercase;
-            margin: 5px 0;
-            text-shadow: 0 0 10px rgba(139, 0, 0, 0.6);
-            animation: pulseWarning 4s ease-in-out infinite;
-        }
-
-        @keyframes pulseWarning {
-            0%, 100% { opacity: 0.5; }
-            50% { opacity: 1; text-shadow: 0 0 15px #ff0000; }
-        }
-
-        .manuscript-display {
-            min-height: 140px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            border-bottom: 1px solid rgba(140, 114, 92, 0.2);
-            border-top: 1px solid rgba(140, 114, 92, 0.2);
-        }
-
-        #typewriter-text {
-            font-size: 1.25rem;
-            line-height: 1.6;
-            color: #f5e6d3;
-            font-weight: 700;
-            text-shadow: 0 0 8px rgba(245, 230, 211, 0.2);
-        }
-
-        .cursor {
-            display: inline-block;
-            background-color: #8b0000;
-            width: 10px;
-            height: 1.2rem;
-            margin-left: 4px;
-            animation: blink 0.8s infinite;
-            box-shadow: 0 0 8px #ff0000;
-        }
-
-        @keyframes blink {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0; }
-        }
-
-        .parchment-card {
-            background-color: #ebd1b5;
-            color: #2b1a0f;
-            padding: 35px 25px;
-            border-radius: 2px;
-            box-shadow: 0 0 30px rgba(0,0,0,0.8), inset 0 0 20px rgba(139, 87, 42, 0.4);
+        /* Section Cards */
+        .card {
+            background-color: rgba(20, 14, 11, 0.9);
+            padding: 30px 25px;
+            border-radius: 3px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.8), inset 0 0 15px rgba(139, 87, 42, 0.2);
             border: 1px solid #c7a783;
-            position: relative;
+            text-align: left;
         }
 
-        .parchment-card::after {
-            content: "";
-            position: absolute;
-            top: -2px; left: -2px; right: -2px; bottom: -2px;
-            border: 2px solid #8b0000;
-            opacity: 0.3;
-            pointer-events: none;
-            box-shadow: 0 0 15px #8b0000;
-        }
-
-        .parchment-card h2 {
+        .card h2 {
             font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             letter-spacing: 0.05em;
-            margin-bottom: 10px;
+            margin-bottom: 15px;
+            color: #d4833e;
             text-transform: uppercase;
+            border-bottom: 1px solid rgba(140, 114, 92, 0.3);
+            padding-bottom: 8px;
         }
 
-        .parchment-card p {
+        .card p {
             font-size: 0.9rem;
-            line-height: 1.4;
-            margin-bottom: 25px;
-            font-style: italic;
-            color: #4a3221;
-        }
-
-        .security-note {
-            font-size: 0.75rem !important;
-            color: #5c3e2b !important;
-            margin-top: -15px;
-            margin-bottom: 20px !important;
-            font-weight: bold;
-            letter-spacing: 0.05em;
-        }
-
-        .form-group {
-            width: 100%;
+            line-height: 1.6;
+            color: #ebd1b5;
             margin-bottom: 15px;
         }
 
+        /* Stockist Box Highlight */
+        .stockist-box {
+            background: rgba(139, 0, 0, 0.15);
+            border-left: 4px solid #8b0000;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: #f5e6d3;
+        }
+
+        .stockist-box strong {
+            color: #ff5722;
+        }
+
+        /* Book Grid Layout */
+        .book-item {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed rgba(140, 114, 92, 0.3);
+        }
+
+        .book-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .book-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: #f5e6d3;
+            font-weight: bold;
+        }
+
+        .book-genre {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: #d4833e;
+        }
+
+        .btn-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .action-btn {
+            flex: 1;
+            padding: 10px;
+            background-color: #2b1a0f;
+            color: #ebd1b5;
+            text-decoration: none;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.9rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            font-weight: bold;
+            border: 1px solid #c7a783;
+            transition: all 0.2s ease;
+        }
+
+        .action-btn:hover {
+            background-color: #8b0000;
+            color: #ffffff;
+            border-color: #ff5722;
+        }
+
+        /* Newsletter Form */
         .input-field {
             width: 100%;
             padding: 12px;
-            background: transparent;
-            border: none;
-            border-bottom: 2px solid #2b1a0f;
+            background: #0a0503;
+            border: 1px solid #c7a783;
             font-family: 'Courier Prime', monospace;
-            font-size: 1rem;
-            color: #2b1a0f;
-            font-weight: 700;
+            font-size: 0.9rem;
+            color: #ebd1b5;
             outline: none;
-        }
-
-        .input-field::placeholder {
-            color: rgba(43, 26, 15, 0.6);
+            margin-bottom: 12px;
         }
 
         .submit-btn {
             width: 100%;
-            padding: 15px;
-            background-color: #2b1a0f;
-            color: #ebd1b5;
+            padding: 12px;
+            background-color: #d4833e;
+            color: #0a0503;
             border: none;
             font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
+            font-size: 1rem;
             letter-spacing: 0.1em;
             text-transform: uppercase;
-            font-weight: 700;
+            font-weight: bold;
             cursor: pointer;
-            transition: all 0.3s ease;
-            margin-top: 10px;
+            transition: all 0.2s ease;
         }
 
         .submit-btn:hover {
             background-color: #8b0000;
-            color: #ffffff;
-            box-shadow: 0 0 15px rgba(139, 0, 0, 0.6);
+            color: #fff;
+        }
+
+        footer {
+            font-size: 0.75rem;
+            color: #8c725c;
+            letter-spacing: 0.1em;
+            margin-top: 10px;
         }
     </style>
 </head>
@@ -240,100 +231,110 @@
 
     <div class="container">
         
-        <!-- Live Brand Emblem Image -->
+        <!-- Logo -->
         <div class="brand-logo-frame">
             <img src="logo.png" alt="Morvan Grimley Logo">
         </div>
 
+        <!-- Header -->
         <header class="author-header">
             <h1>Morvan Grimley</h1>
-            <p>Manuscript Dispatch Protocol</p>
+            <p>Visceral Dark Fiction</p>
         </header>
 
-        <div class="ritual-warning">Beware, the ritual is beginning...</div>
+        <!-- Bio Card -->
+        <section class="card">
+            <h2>About the Author</h2>
+            <p>Morvan Grimley writes unapologetic, high-octane dark fiction where the body counts are high, the magic is volatile, and the monsters don't negotiate. Specializing in Weird Western creature features, grimdark fantasy, and visceral dark sci-fi, Grimley skips the slow-burn buildup to drop readers straight into the slaughter.</p>
+        </section>
 
-        <!-- Stable Typewriter Text Workspace -->
-        <section class="manuscript-display">
-            <div id="manuscript-box">
-                <span id="typewriter-text"></span><span class="cursor"></span>
+        <!-- Bookshelf Card -->
+        <section class="card">
+            <h2>The Catalog</h2>
+            
+            <!-- Book 1 -->
+            <div class="book-item">
+                <div class="book-genre">Weird Western Creature Feature</div>
+                <div class="book-title">The Men That Beasts Fear</div>
+                <p style="font-size:0.85rem; margin-bottom:5px; color:#bfa68f;">Thirty-seven notches on his revolver, an ancient werewolf cult, and a relentless train-top massacre. Available now in eBook, Paperback, and Hardcover.</p>
+                <div class="btn-row">
+                    <a href="https://www.amazon.com/dp/B0HHQXDY25" class="action-btn" target="_blank">Buy Online</a>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="book-item">
+                <div class="book-genre">Dark Sci-Fi Survival Thriller • Coming Dec 15</div>
+                <div class="book-title">Moon's Mile</div>
+                <p style="font-size:0.85rem; margin-bottom:5px; color:#bfa68f;">A volcanic slave planet, cybernetic enhancements, and a terrifying biopunk awakening. Pre-order live now.</p>
+                <div class="btn-row">
+                    <a href="https://www.amazon.com/dp/B0HN69Q138" class="action-btn" target="_blank">Pre-Order eBook</a>
+                </div>
+            </div>
+
+            <!-- Book 3 Tease -->
+            <div class="book-item">
+                <div class="book-genre">Grimdark Fantasy Epic • Coming 2027</div>
+                <div class="book-title">The Bleak Decurrent</div>
+                <p style="font-size:0.85rem; margin-bottom:5px; color:#bfa68f;">A greedy mercenary, a hooded sorcerer, and a dynasty of blood. In development.</p>
+            </div>
+
+            <!-- Local Stockist Callout -->
+            <div class="stockist-box">
+                📍 <strong>Local Readers:</strong> Signed and standard physical copies of <em>The Men That Beasts Fear</em> can be purchased locally in print at <strong>Wayfarer Books</strong> in Lancaster, Ohio.
             </div>
         </section>
 
-        <main class="parchment-card">
+        <!-- Newsletter Card -->
+        <section class="card">
             <h2>Join the Posse</h2>
-            <p>The dark frontier is expanding, and some debts are paid with gnashing teeth. Secure your spot for the upcoming launch updates.</p>
+            <p style="font-size:0.85rem; margin-bottom:15px;">Register your access key for exclusive intel, ARCs, and direct launch dispatches from Morvan Grimley.</p>
             
-            <!-- Explicit Safety Disclaimer Note -->
-            <p class="security-note">🛡️ Official Author Mailing List • Secure Launch Registration for an Upcoming Creature Feature Novel.</p>
-            
-            <!-- FormSubmit Endpoint (100% Free with Built-In Autoresponder) -->
             <form action="https://formsubmit.co/Morvangrimley@gmail.com" method="POST">
-                
-                <!-- 1. The Subject Line of the automated email -->
                 <input type="hidden" name="_subject" value="[Access Key Verified] Welcome to the posse.">
-
-                <!-- 2. The Automated Welcome Email message sent to the subscriber -->
                 <input type="hidden" name="_autoresponse" value="Access Key Verified. Welcome to the posse.
 
-You made it past the threshold and into the dark frontier. If you registered on my page, it means you're looking for stories that hit hard, move fast, and don't stop to let you catch your breath.
+You made it past the threshold and into the dark frontier. If you registered here, it means you're looking for dark fiction that hits hard, moves fast, and offers zero slow-burns. 
 
-I write Pulp Creature Features, Dark Sci-Fi, and Grimdark Fiction. I don't write slow burns or polite campfire tales—I write about unholy curses, shotgun shells packed with graveyard dirt, bloodthirsty beasts, and desperate survivors.
+I write unapologetic Weird Westerns, Dark Sci-Fi, and Grimdark Fantasy. Here is where you can find my work:
+
+🐺 OUT NOW: THE MEN THAT BEASTS FEAR
+A blood-soaked Weird Western Creature Feature. Thirty-seven notches, an ancient werewolf cult, and unrelenting action. 
+Find it on Amazon and major retailers!
+
+🚀 PRE-ORDER: MOON'S MILE (Drops Dec 15)
+A brutal dark sci-fi survival thriller. Volcanic ash pits, cybernetic titanium enhancements, and cosmic horror. 
+Pre-order the eBook for $3.99 today!
+
+⚔️ COMING SOON: The Bleak Decurrent (2027)
+A gritty, 300-page descent into a world of dark magic and blood-soaked ruthlessness.
+
+What to expect in these dispatches:
+- First access to launch dates, discounts, and pre-orders.
+- Exclusive concept art and deleted kill scenes.
+- Early access to future ARCs.
+
+To break the ice: Hit "Reply" to this email and tell me—what is your all-time favorite dark sci-fi, western, or horror movie? I read and answer every response.
 
 Keep your powder dry and watch the shadows.
 
-Best,
+Best regards,
 Morvan Grimley
-Author of Grimdark, Dark Sci-Fi & Pulp Creature Features">
-
-                <!-- Keep standard captcha enabled so the autoresponder is allowed to send -->
-    <input type="hidden" name="_captcha" value="true">
+morvangrimley.com">
+                <input type="hidden" name="_captcha" value="true">
 
                 <div class="form-group">
-                    <input type="email" name="email" class="input-field" placeholder="ENTER YOUR EMAIL COORDS..." required>
+                    <input type="email" name="email" class="input-field" placeholder="ENTER YOUR EMAIL..." required>
                 </div>
-                <button type="submit" class="submit-btn">Register Access Key</button>
+                <button type="submit" class="submit-btn">Authorize Entry</button>
             </form>
-        </main>
+        </section>
+
+        <footer>
+            &copy; 2026 Morvan Grimley. All Rights Reserved.
+        </footer>
 
     </div>
-
-    <!-- Typewriter Script -->
-    <script>
-        const lines = [
-            "\"Mick, get the boy out of here!\"",
-            "Viktor’s skin split under the pressure of the transformation.",
-            "Bone and marrow twisted as he erupted."
-        ];
-
-        let lineIndex = 0;
-        let charIndex = 0;
-        const textElement = document.getElementById("typewriter-text");
-        
-        function typeLine() {
-            if (charIndex < lines[lineIndex].length) {
-                textElement.textContent += lines[lineIndex].charAt(charIndex);
-                charIndex++;
-                setTimeout(typeLine, 50); 
-            } else {
-                setTimeout(eraseLine, 2500); 
-            }
-        }
-
-        function eraseLine() {
-            if (textElement.textContent.length > 0) {
-                textElement.textContent = textElement.textContent.slice(0, -1);
-                setTimeout(eraseLine, 15); 
-            } else {
-                lineIndex = (lineIndex + 1) % lines.length;
-                charIndex = 0;
-                setTimeout(typeLine, 500);
-            }
-        }
-
-        window.onload = function() {
-            setTimeout(typeLine, 500);
-        };
-    </script>
 
 </body>
 </html>
