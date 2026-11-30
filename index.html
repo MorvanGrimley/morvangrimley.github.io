@@ -57,7 +57,15 @@
         }
 
         .book-card { display: flex; gap: 20px; margin-bottom: 25px; border-bottom: 1px solid #333; padding-bottom: 20px; }
-        .book-thumb { width: 100px; border: 1px solid #5e0000; }
+        .book-thumb {
+            width: 100px;
+            height: 150px; 
+            object-fit: cover; /* This centers and crops perfectly */
+            object-position: top; /* Keeps the title/top of cover visible */
+            box-shadow: 0 0 15px rgba(0,0,0,0.8);
+            border: 1px solid #c7a783;
+            flex-shrink: 0;
+        }
         .book-title { font-weight: bold; color: #d1d1d1; }
         
         .action-btn {
